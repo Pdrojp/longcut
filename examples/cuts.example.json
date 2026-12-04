@@ -1,0 +1,25 @@
+{
+  "clips": [
+    {
+      "name": "summary-60s",
+      "target_seconds": 60,
+      "tighten": true,
+      "segments": [
+        {"id": 37},
+        {"ids": [4, 6]},
+        {"ids": [12, 14]},
+        {"ids": [21, 22]},
+        {"start": 301.4, "end": 306.9}
+      ]
+    },
+    {
+      "name": "tip-30s",
+      "target_seconds": 30,
+      "tighten": true,
+      "segments": [
+        {"id": 18},
+        {"ids": [15, 17]}
+      ]
+    }
+  ]
+}

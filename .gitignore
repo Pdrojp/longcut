@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env
+*.key
+
+# Media and working folders: never commit footage or transcripts
+*.longcut/
+*.mp4
+*.mov
+*.mkv
+*.m4v
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.srt
+*.ass
+fonts/
+
+.DS_Store
